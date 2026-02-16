@@ -1,0 +1,26 @@
+[
+    {
+        "tipo_cliente": "Corporativo",
+        "nombre": "Ana",
+        "apellido": "Vera",
+        "telefono": 56987412589,
+        "direccion": "Calle 147",
+        "email": "ana@chile.com"
+    },
+    {
+        "tipo_cliente": "Regular",
+        "nombre": "Diego",
+        "apellido": "Torres",
+        "telefono": 5697841256,
+        "direccion": "los vinos123",
+        "email": "diego@chile.cl"
+    },
+    {
+        "tipo_cliente": "Premium",
+        "nombre": "Luis",
+        "apellido": "Soto",
+        "telefono": 5697841257,
+        "direccion": "los alerces123",
+        "email": "luis@chile.cl"
+    }
+]
